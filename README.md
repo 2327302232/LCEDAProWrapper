@@ -1,6 +1,6 @@
 # 嘉立创 EDA Pro 安卓壳（LCEDAProWrapper）
 
-远程仓库（默认私有）：https://github.com/2327302232/LCEDAProWrapper
+远程仓库：https://github.com/2327302232/LCEDAProWrapper
 
 把嘉立创 EDA 专业版网页版（`https://pro.lceda.cn/editor`）封装成无浏览器界面元素的安卓应用，在平板上全屏横屏运行。采用**原生 Kotlin + 系统 WebView 单 Activity 壳**，不依赖 AndroidX，APK 体积约 **873 KB**。
 
@@ -10,6 +10,16 @@
 - 已在目标设备 **OPPO Pad 4 Pro**（系统 WebView `com.google.android.webview` 157，Android 16 / targetSdk 36 兼容）上实装验证。
 
 ![运行效果](docs/screenshot-editor.png)
+
+## 下载安装（直接用 Release，无需编译）
+
+1. 打开仓库的 [Releases 页面](https://github.com/2327302232/LCEDAProWrapper/releases/latest)，下载附件 **`LCEDAPro-v1.0.apk`**（也可直接点此下载：[v1.0 APK](https://github.com/2327302232/LCEDAProWrapper/releases/download/v1.0/LCEDAPro-v1.0.apk)）。
+2. 把 APK 传到安卓平板/手机上点击安装（要求 Android 8.0 / API 26 及以上，首次安装需在系统弹窗里允许“安装未知来源应用”）。
+3. 以后同一签名重新出包时直接覆盖安装，登录状态会保留；卸载重装会清空登录状态。
+
+> **Release 会跟着网页版更新吗？**
+> - **网页内容更新不用管**：这个 APK 只是一个加载 `https://pro.lceda.cn/editor` 的壳，嘉立创官网日常更新编辑器版本后，你下次打开 App 自动就是最新版网页，不需要重新下载 APK。
+> - **APK 本体不会自动升级**：GitHub 上的 Release 附件是固定文件，App 内没有自更新逻辑。只有当我们修改了壳的原生功能/修复兼容性问题并发布新版本 Release 时，才需要重新下载覆盖安装。
 
 ---
 
