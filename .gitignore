@@ -1,0 +1,29 @@
+# Gradle / build outputs
+.gradle/
+.kotlin/
+.gradle-home/
+build/
+app/build/
+
+# Local config
+local.properties
+local.properties.local
+
+# Environment backups
+.env-backup/
+
+# Downloaded offline archives (local-only, wrapper uses online URL by default)
+downloads/
+
+# Bundled SDK / JDK / Gradle distributions
+android-sdk/
+jdk/
+tools/
+
+# IDE / signing keys
+.idea/
+*.iml
+*.keystore
+*.jks
+
+/gradle/current
